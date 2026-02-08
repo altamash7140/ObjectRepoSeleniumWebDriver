@@ -1,0 +1,11 @@
+ChromeDriver=C:/Selenium BootCamp 2026/ObjectRepoSelleniumWebDriver/Chrome Browser Jars/chromedriver.exe
+EdgeDriver=C:/Selenium BootCamp 2026/ObjectRepoSelleniumWebDriver/Edge Browser Jars/msedgedriver.exe
+FireFoxDriver=C:/Selenium BootCamp 2026/ObjectRepoSelleniumWebDriver/FireFox Browser Jars/geckodriver.exe
+
+BaseUrl=https://www.saucedemo.com/
+
+Uname=standard_user
+Password=secret_sauce
+SignIn=//input[@id='login-button']
+
+ExcelPath=
